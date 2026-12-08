@@ -1,4 +1,4 @@
-{% set version = "4.0.0" %}
+{% set version = "4.0.1" %}
 
 package:
   name: triqs_dftkit
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/TRIQS/dftkit/releases/download/{{ version }}/dftkit-{{ version }}.tar.gz
-  sha256: 97b01d61af8132dde0e280ae4a872eec29908d7eb4b03fb649f848af83ae6bf7
+  sha256: 2b558f78a5a71fab80b6c47142c9eac25a3a6232c215dadd61bd708f99dbc57c
 
 build:
-  number: 3
+  number: 0
   skip: true  # [win]
   # Boost is header-only here; libboost-devel provides BoostConfig.cmake for
   # find_package(Boost) under CMP0167, but its compiled-lib run_export is not needed.
